@@ -1,0 +1,36 @@
+:root {
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: #f8fafc;
+  background: #060d1a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --canvas-deep: #060d1a;
+  --canvas-mid: #0a162b;
+  --canvas-top: #0d1e38;
+  --glass-surface: rgba(255, 255, 255, 0.045);
+  --glass-hairline: rgba(255, 255, 255, 0.12);
+  --sky: #bae6fd;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 18% 14%, rgba(56, 189, 248, 0.14), transparent 48%),
+    radial-gradient(circle at 82% 24%, rgba(129, 140, 248, 0.13), transparent 50%),
+    radial-gradient(circle at 50% 90%, rgba(251, 191, 36, 0.08), transparent 50%),
+    linear-gradient(165deg, #060d1a, #0a162b 52%, #0d1e38);
+  background-attachment: fixed;
+}
+
+button, input { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }

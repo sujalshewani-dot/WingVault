@@ -1,0 +1,9 @@
+:root {
+  --canvas-deep: #060d1a;
+  --canvas-mid: #0a162b;
+  --canvas-top: #0d1e38;
+  --glass-surface: rgba(255, 255, 255, 0.045);
+  --glass-hairline: rgba(255, 255, 255, 0.12);
+  --sky: #bae6fd;
+  --text: #f8fafc;
+}
